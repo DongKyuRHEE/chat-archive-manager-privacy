@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chat Archive Manager v1.0.2 개인정보처리방침 · Privacy Policy">
+  <title>Chat Archive Manager · 개인정보처리방침 / Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --paper:#f3f6fa; --ink:#16304b; --card:#fff; --line:#bac9d8; --link:#005887; }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper:#101a25; --ink:#e7eff7; --card:#182636; --line:#48617b; --link:#9cd8ff; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:1rem/1.75 system-ui,"Malgun Gothic",sans-serif; }
+    header, main { max-width:52rem; margin-inline:auto; padding-inline:clamp(1rem,5vw,3rem); }
+    header { padding-block:2.2rem 1.2rem; }
+    h1 { margin:0; font-size:clamp(1.8rem,5vw,2.7rem); line-height:1.18; }
+    h2 { margin:0 0 1.2rem; font-size:1.55rem; }
+    h3 { margin:1.3rem 0 .25rem; font-size:1.08rem; }
+    p { margin:.45rem 0; overflow-wrap:anywhere; }
+    nav { display:flex; gap:1.2rem; margin-top:1rem; }
+    section { background:var(--card); padding:clamp(1rem,4vw,2rem); border:1px solid var(--line); border-radius:.65rem; margin-bottom:1.5rem; }
+    a { color:var(--link); text-underline-offset:.16em; }
+    a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chat Archive Manager</h1>
+    <p>DongKyuRHEE · v1.0.2</p>
+    <nav aria-label="언어 / Language"><a href="#ko">한국어</a><a href="#en" lang="en">English</a></nav>
+  </header>
+  <main>
+    <section id="ko" aria-labelledby="ko-title">
+      <h2 id="ko-title">개인정보처리방침</h2>
+      <h3>로컬 보존</h3>
+      <p>앱은 사용자가 가져온 원본 파일의 사본을 보존합니다. 원본에 포함된 대화 내용, 제목, 첨부, 식별자와 날짜에는 개인정보가 포함될 수 있습니다. 앱은 Windows 사용자 프로필의 앱 데이터 위치와 사용자가 지정한 출력 위치에 원본 사본, SQLite 데이터베이스, 작업 이력, PDF, 검증 정보와 주제 색인(CKI)을 저장합니다. 브라우저 화면은 이 PC의 루프백 주소에 연결합니다. 로컬 보존에는 계정이 필요 없으며, 이 기능은 대화 데이터를 게시자 서버로 전송하지 않습니다.</p>
+      <h3>선택 사항인 Google Drive 연동</h3>
+      <p>Google 계정을 연결하면 기본 브라우저에서 Google의 인증 화면을 엽니다. 앱은 Google 인증 및 토큰 서비스와 통신하고 <code>drive.file</code> 권한으로 연결된 Drive 항목을 조회합니다. 업로드를 선택하면 보존 PDF와 파일 메타데이터가 지정한 폴더로 전송됩니다. PDF에 원문이나 첨부가 포함될 수 있습니다. 앱은 결과 확인을 위해 Drive 파일 ID 및 검증 정보를 로컬에 기록합니다. 저장하는 OAuth 클라이언트 설정과 갱신 토큰은 Windows 사용자 범위 DPAPI로 보호합니다.</p>
+      <p>전송은 계정 연결·인증 갱신·Drive 조작에 필요한 시점에 Google에 HTTPS로 이루어집니다. 로그인·토큰 교환 정보, 선택한 PDF, 파일명과 대상 폴더 식별자가 해당 동작에 따라 전송됩니다. Google은 거주 국가 밖에서 정보를 처리할 수 있다고 안내합니다. 앱에서 사용자의 Drive 저장 국가를 확인하거나 지정하는 기능은 제공하지 않습니다. 로컬 보존만 사용하려면 Google 계정을 연결하지 않으면 됩니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></p>
+      <h3>선택 사항인 로컬 AI 분석</h3>
+      <p>분석을 실행하면 앱은 선택한 대화의 텍스트와 근거 식별자를 이 PC의 로컬 Ollama 서비스에 보내고, 인용을 포함할 수 있는 분석 결과를 PDF 출력 위치에 저장합니다.</p>
+      <h3>보관과 삭제</h3>
+      <p>앱은 자료를 정기적으로 삭제하지 않습니다. 환경설정에서 데이터 및 출력 위치를 확인할 수 있습니다. 앱을 종료한 뒤 해당 위치의 보존 자료를 삭제할 수 있습니다. 데이터베이스와 원본 또는 출력 파일 일부만 삭제하면 해당 기록을 열거나 재개하지 못할 수 있습니다. Drive 사본은 Google Drive에서 별도로 삭제할 수 있고, Google 계정 설정에서 앱 권한을 철회할 수 있습니다. 앱 제거 후에도 사용자 지정 출력 위치와 Drive 사본은 남을 수 있습니다.</p>
+      <h3>보호와 이용자 선택</h3>
+      <p>사용자는 환경설정에서 저장 위치를 확인하고 원본과 결과를 열 수 있습니다. 브라우저의 로컬 화면은 해당 탭의 세션 저장소를 이용해 앱 접속 토큰을 유지합니다. Windows DPAPI 보호는 저장된 Google 인증 정보에 적용됩니다. 앱은 일반 원본, PDF, SQLite 파일을 별도로 암호화하지 않습니다.</p>
+      <h3>정책 페이지 방문</h3>
+      <p>이 정책 페이지의 HTML은 쿠키, 분석 스크립트, 입력 양식을 사용하지 않습니다. GitHub Pages에 게시하면 호스팅 제공자인 GitHub는 보안 목적으로 방문자의 IP 주소를 기록합니다. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages의 데이터 수집 안내</a></p>
+      <h3>개인정보 문의와 방침 적용일</h3>
+      <p>개인정보 문의·권리 행사 요청은 <a href="mailto:mrmoong72@gmail.com">mrmoong72@gmail.com</a>으로 보내 주십시오.</p>
+      <p>게시자 DongKyuRHEE는 답변과 요청 처리를 위해 문의자의 이메일 주소, 문의 내용과 회신 기록을 이용합니다. 게시자가 문의 기록에 접근하며, 문의 처리가 끝난 날부터 90일간 보관한 뒤 메일함에서 삭제합니다. 본인 또는 법정대리인은 같은 주소로 열람, 정정, 삭제, 처리정지 등 적용되는 권리 행사를 요청할 수 있습니다.</p>
+      <p>시행일 <time datetime="2026-12-13">2026년 12월 13일</time></p>
+    </section>
+    <section id="en" lang="en" aria-labelledby="en-title">
+      <h2 id="en-title">Privacy policy</h2>
+      <h3>Local archiving</h3>
+      <p>The app keeps a copy of each source file you import. Conversation text, titles, attachments, identifiers and dates in a source can contain personal information. The app saves source copies, a SQLite database, job history, PDFs, verification records and a topic index (CKI) in the app data location under your Windows profile and in the output location you choose. The browser interface connects to a loopback address on your PC. Local archiving requires no account and does not send conversation data to the publisher's servers.</p>
+      <h3>Optional Google Drive integration</h3>
+      <p>When you connect your Google account, the app opens Google's sign-in page in your default browser. It communicates with Google's authorization and token services and uses the <code>drive.file</code> scope to look up Drive items available to the app. When you choose to upload, the app sends the archived PDF and file metadata to the folder you designate. The PDF may include source text or attachments. The app records Drive file identifiers and verification information locally so you can check the result. Windows user-scoped DPAPI protects saved OAuth client settings and refresh tokens.</p>
+      <p>The app sends data to Google over HTTPS when needed to connect your account, refresh authorization or perform a Drive action. Depending on the action, this can include sign-in or token exchange information, a selected PDF, its filename and the destination folder ID. Google says it may process information outside your country of residence. The app has no feature to determine or choose the country where your Drive data is stored. To use local archiving only, keep your Google account disconnected. <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></p>
+      <h3>Optional local AI analysis</h3>
+      <p>When you request analysis, the app sends selected conversation text and reference identifiers to the local Ollama service on your PC. It stores the results, which can contain quotations, in the PDF output location.</p>
+      <h3>Retention and deletion</h3>
+      <p>The app does not periodically delete records. Find the data and output locations in Settings, then quit the app before removing records. Deleting only part of the database, source files or outputs can prevent you from opening or resuming the affected records. You can delete Drive copies in Google Drive and revoke the app's access in your Google account. Custom output folders and Drive copies can remain after uninstalling the app.</p>
+      <h3>Safeguards and user controls</h3>
+      <p>You can find your data and output folders in Settings and open your source and output files. The local browser interface uses the tab's session storage to retain an access token. Windows DPAPI protects saved Google credentials. The app does not separately encrypt source files, PDFs or the SQLite database.</p>
+      <h3>Visiting this policy page</h3>
+      <p>This HTML page uses no cookies, analytics scripts or forms. When hosted on GitHub Pages, GitHub logs visitors' IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a></p>
+      <h3>Privacy contact and effective date</h3>
+      <p>For privacy inquiries or requests to exercise your privacy rights, email <a href="mailto:mrmoong72@gmail.com">mrmoong72@gmail.com</a>.</p>
+      <p>Publisher DongKyuRHEE uses your email address, inquiry and correspondence to respond and handle your request. The publisher accesses these records and keeps them for 90 days after the inquiry is closed, then deletes them from the mailbox. You or your legal representative may use the same address to request access, correction, deletion, restriction of processing or other applicable privacy rights.</p>
+      <p>Effective date <time datetime="2026-12-13">December 13, 2026</time></p>
+    </section>
+  </main>
+</body>
+</html>
